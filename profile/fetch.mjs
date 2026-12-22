@@ -140,6 +140,154 @@ const REPOS_PAGE_QUERY = `
   }
 `;
 
+const RECENT_COMMITS_QUERY = `
+  query RecentCommits($login: String!) {
+    user(login: $login) {
+      repositories(
+        first: 10
+        ownerAffiliations: OWNER
+        isFork: false
+        privacy: PUBLIC
+        orderBy: { field: PUSHED_AT, direction: DESC }
+      ) {
+        nodes {
+          name
+          defaultBranchRef {
+            target {
+              ... on Commit {
+                history(first: 8) {
+                  nodes {
+                    oid
+                    abbreviatedOid
+                    messageHeadline
+                    committedDate
+                    author {
+                      user {
+                        login
+                      }
+                      name
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+`;
+
+function isBotCommit(authorLogin, authorName, message) {
+  const loginLower = String(authorLogin || '').toLowerCase();
+  const nameLower = String(authorName || '').toLowerCase();
+  const msgLower = String(message || '').toLowerCase();
+  return (
+    loginLower.includes('[bot]') ||
+    nameLower.includes('[bot]') ||
+    nameLower === 'github-actions' ||
+    msgLower.startsWith('chore(profile): refresh animated svg cards')
+  );
+}
+
+async function fetchRecentCommits(token, login, limit = 4) {
+  const loginLower = String(login).toLowerCase();
+  const bySha = new Map();
+
+  const addCommit = ({ sha, repo, message, date, authorLogin, authorName }) => {
+    if (!sha || !message || !date) return;
+    if (isBotCommit(authorLogin, authorName, message)) return;
+    if (authorLogin && authorLogin.toLowerCase() !== loginLower) return;
+    const key = sha.slice(0, 7);
+    if (bySha.has(key)) return;
+    bySha.set(key, {
+      sha: key,
+      repo: String(repo || '').includes('/') ? String(repo).split('/').pop() : String(repo || ''),
+      message: String(message).split('\n')[0].trim(),
+      date: String(date).slice(0, 10),
+      ts: new Date(date).getTime() || 0,
+    });
+  };
+
+  // 1. GraphQL history from the 10 most recently pushed owned public repos
+  try {
+    const data = await graphql(token, RECENT_COMMITS_QUERY, { login });
+    for (const repo of data?.user?.repositories?.nodes || []) {
+      const nodes = repo?.defaultBranchRef?.target?.history?.nodes || [];
+      for (const c of nodes) {
+        addCommit({
+          sha: c.abbreviatedOid || c.oid,
+          repo: repo.name,
+          message: c.messageHeadline,
+          date: c.committedDate,
+          authorLogin: c.author?.user?.login,
+          authorName: c.author?.name,
+        });
+      }
+    }
+  } catch (err) {
+    console.warn(`Warning: GraphQL recent commits failed (${err.message})`);
+  }
+
+  // 2. REST public PushEvents (catches collaborator / org repos too!)
+  try {
+    const headers = {
+      Authorization: `Bearer ${token}`,
+      'User-Agent': 'profile-cards-fetcher',
+      Accept: 'application/vnd.github+json',
+    };
+    const evRes = await fetch(`https://api.github.com/users/${encodeURIComponent(login)}/events/public?per_page=100`, { headers });
+    if (evRes.ok) {
+      const events = await evRes.json();
+      const pushHeads = [];
+      for (const ev of events || []) {
+        if (ev.type !== 'PushEvent') continue;
+        const repoName = ev.repo?.name || '';
+        const payloadCommits = ev.payload?.commits || [];
+        if (payloadCommits.length > 0) {
+          for (const pc of payloadCommits) {
+            addCommit({
+              sha: pc.sha,
+              repo: repoName,
+              message: pc.message,
+              date: ev.created_at,
+              authorLogin: ev.actor?.login || login,
+              authorName: pc.author?.name,
+            });
+          }
+        } else if (ev.payload?.head) {
+          const short = ev.payload.head.slice(0, 7);
+          if (!bySha.has(short) && pushHeads.length < 10) {
+            pushHeads.push({ repoName, sha: ev.payload.head });
+          }
+        }
+      }
+
+      for (const { repoName, sha } of pushHeads) {
+        if (!repoName || !sha) continue;
+        const cRes = await fetch(`https://api.github.com/repos/${repoName}/commits/${sha}`, { headers });
+        if (!cRes.ok) continue;
+        const c = await cRes.json();
+        addCommit({
+          sha: c.sha,
+          repo: repoName,
+          message: c.commit?.message,
+          date: c.commit?.author?.date || c.commit?.committer?.date,
+          authorLogin: c.author?.login,
+          authorName: c.commit?.author?.name,
+        });
+      }
+    }
+  } catch (err) {
+    console.warn(`Warning: REST PushEvents fetch failed (${err.message})`);
+  }
+
+  return [...bySha.values()]
+    .sort((a, b) => b.ts - a.ts)
+    .slice(0, limit)
+    .map(({ ts, ...rest }) => rest);
+}
+
 async function fetchLifetimeCommits(token, login, years) {
   if (!Array.isArray(years) || years.length === 0) return null;
   const selections = years.map((year) => {
@@ -233,6 +381,9 @@ async function main() {
     console.warn(`Warning: could not fetch lifetime commit breakdown (${err.message}); using trailing-year commits.`);
   }
 
+  const recentLimit = Math.min(6, Math.max(1, Number(config.recentCommitsCount) || 4));
+  const recentCommits = await fetchRecentCommits(token, login, recentLimit);
+
   const payload = {
     fetchedAt: new Date().toISOString(),
     sample: false,
@@ -252,6 +403,7 @@ async function main() {
       followers: user.followers?.totalCount ?? 0,
     },
     languages,
+    recentCommits,
     calendar: {
       totalContributions: calendar.totalContributions ?? 0,
       weeks,

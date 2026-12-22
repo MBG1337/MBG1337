@@ -874,10 +874,11 @@ async function renderHeaderCard(config, portrait, mode, t, fontReg) {
   });
 }
 
-// ---------- CARD 2: ABOUT (git log --graph) ----------
-async function renderAboutCard(config, mode, t, fontReg) {
+// ---------- CARD 2: ABOUT / LATEST COMMITS (git log --graph) ----------
+async function renderAboutCard(config, data, mode, t, fontReg) {
   const W = 1280;
-  const entries = (config.about || []).slice(0, 6);
+  const liveCommits = Array.isArray(data?.recentCommits) && data.recentCommits.length > 0 ? data.recentCommits : null;
+  const entries = (liveCommits || config.about || []).slice(0, 6);
   const rowH = 54;
   const topPad = 68;
   const H = topPad + entries.length * rowH + 24;
@@ -885,7 +886,10 @@ async function renderAboutCard(config, mode, t, fontReg) {
   const fonts = fontReg.createCollector();
 
   const headerTitle = fonts.use('git log --graph --oneline', true);
-  const headerMeta = fonts.use(`${entries.length} commits · main`, false);
+  const headerMeta = fonts.use(
+    liveCommits ? `${entries.length} latest commits · live` : `${entries.length} commits · main`,
+    false,
+  );
 
   const lineX = 56;
   const lineY1 = topPad + 16;
@@ -904,9 +908,13 @@ async function renderAboutCard(config, mode, t, fontReg) {
 
   entries.forEach((entry, i) => {
     const cy = topPad + i * rowH + 16;
-    const hash = shortHash(`${entry.message}|${entry.date}`);
+    const hash = entry.sha ? String(entry.sha).slice(0, 7) : shortHash(`${entry.message}|${entry.date}`);
     const isHead = i === 0;
-    const msg = fonts.use(entry.message, false);
+    const repoPrefix = entry.repo ? `${entry.repo}: ` : '';
+    const maxMsgLen = isHead ? 62 : 76;
+    const rawCombined = `${repoPrefix}${entry.message || ''}`;
+    const trimmed = rawCombined.length > maxMsgLen ? `${rawCombined.slice(0, maxMsgLen - 1).trimEnd()}…` : rawCombined;
+    const msg = fonts.use(trimmed, false);
     const date = fonts.use(entry.date, false);
     fonts.use(hash, true);
 
@@ -968,7 +976,7 @@ async function renderAboutCard(config, mode, t, fontReg) {
   return wrapSvg({
     width: W,
     height: H,
-    title: `About ${config.headerName} — git log`,
+    title: `${config.headerName} — ${liveCommits ? 'Latest GitHub commits' : 'About git log'}`,
     css,
     body,
     fontsCss,
@@ -1881,7 +1889,7 @@ async function main() {
     const t = config.theme[mode];
     const jobs = [
       ['header', renderHeaderCard(config, portrait, mode, t, fontReg)],
-      ['about', renderAboutCard(config, mode, t, fontReg)],
+      ['about', renderAboutCard(config, data, mode, t, fontReg)],
       ['stack', renderStackCard(config, mode, t, fontReg)],
       ['stats', renderStatsCard(config, data, mode, t, fontReg)],
       ['languages', renderLanguagesCard(config, data, mode, t, fontReg)],
