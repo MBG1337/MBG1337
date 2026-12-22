@@ -1,0 +1,132 @@
+{
+  "username": "MBG1337",
+  "headerName": "MBG1337",
+  "role": "Full stack developer building fast desktop apps, web tools, and client mods.",
+  "location": "Hyderabad, India",
+  "photo": "profile/assets/avatar.jpg",
+  "photoCrop": {
+    "x": 0.12,
+    "y": 0.04,
+    "size": 0.72
+  },
+  "about": [
+    {
+      "message": "feat(mcode): shipping Rust + Tauri 2 desktop editor releases",
+      "date": "2026-12"
+    },
+    {
+      "message": "learn(cpp): exploring C++ performance and native tooling",
+      "date": "2026-12"
+    },
+    {
+      "message": "ship(v1.1): launched MCode with CodeMirror 6 and live preview",
+      "date": "2026-12"
+    },
+    {
+      "message": "init(github): started shipping themes, mods, and web tools",
+      "date": "2022-07"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Go", "icon": "go" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Lua", "icon": "lua" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Tauri", "icon": "tauri" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "projects": [
+    {
+      "name": "MCode",
+      "url": "https://github.com/MBG1337/MCode",
+      "description": "Fast, lightweight Windows code editor built with Rust, Tauri 2, and CodeMirror 6.",
+      "language": "TypeScript",
+      "tags": ["Rust", "Tauri 2", "Editor"]
+    },
+    {
+      "name": "Minactyl",
+      "url": "https://github.com/MBG1337/Minactyl",
+      "description": "Pterodactyl client area for hosting platforms with sign-ups, coins, and servers.",
+      "language": "CSS",
+      "tags": ["Pterodactyl", "Hosting", "UI"]
+    },
+    {
+      "name": "McubeTheme",
+      "url": "https://github.com/MBG1337/McubeTheme",
+      "description": "Custom MineCube client and admin panel theme designed for clean dark dashboards.",
+      "language": "CSS",
+      "tags": ["Theme", "CSS", "Panel"]
+    },
+    {
+      "name": "Synthetix-Theme",
+      "url": "https://github.com/MBG1337/Synthetix-Theme",
+      "description": "Custom hosting panel theme crafted with PHP, Blade templates, and TypeScript.",
+      "language": "PHP",
+      "tags": ["PHP", "Blade", "Theme"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@mbg1337",
+      "url": "https://instagram.com/mbg1337",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "MBG1337",
+      "url": "https://github.com/MBG1337",
+      "icon": "github"
+    },
+    {
+      "label": "X",
+      "handle": "@mbgx1337",
+      "url": "https://x.com/mbgx1337",
+      "icon": "x"
+    },
+    {
+      "label": "Email",
+      "handle": "MBGx1337@gmail.com",
+      "url": "mailto:MBGx1337@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#F2F6FB",
+      "border": "#D0DDEC",
+      "text": "#0B1526",
+      "secondary": "#546880",
+      "squares": ["#E0E9F5", "#B8D3F8", "#6EA8F0", "#1E6FE0", "#0C3D99"],
+      "portrait": ["#C6DFFA", "#9BC4F5", "#61A0EE", "#2D78E3", "#1554BE", "#0C3682", "#061B47"],
+      "languages": ["#0C3D99", "#1E6FE0", "#6EA8F0", "#B8D3F8", "#546880", "#9AB0C9"],
+      "sweep": "#7CC0FF",
+      "streakStroke": "#061B47",
+      "streakFill": "#1E6FE0",
+      "subtleBox": "#E8F0F9"
+    },
+    "dark": {
+      "card": "#080D16",
+      "border": "#1B2940",
+      "text": "#F2F6FB",
+      "secondary": "#8AA0BC",
+      "squares": ["#111B2D", "#123063", "#1A52B0", "#2A7AE8", "#66B2FF"],
+      "portrait": ["#0C1D3E", "#12316A", "#1A4EA1", "#256CE0", "#4A96F5", "#86BEFF", "#D2E8FF"],
+      "languages": ["#66B2FF", "#2A7AE8", "#1A52B0", "#123063", "#8AA0BC", "#C2D4EA"],
+      "sweep": "#DCF0FF",
+      "streakStroke": "#DCF0FF",
+      "streakFill": "#4A96F5",
+      "subtleBox": "#0E1726"
+    }
+  }
+}

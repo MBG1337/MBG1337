@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="92" viewBox="0 0 302 92" role="img" aria-label="X — @mbgx1337">
+  <title>X — @mbgx1337</title>
+  <style><![CDATA[
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url('data:font/woff2;base64,d09GMgABAAAAAAS8ABAAAAAACMAAAARgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhQbHhwoBmA/U1RBVF4AdBEICoYIhRgLFgABNgIkAxYEIAWEPgcgDAcbIAejomoxRPZXC6bbFpH+FcFoYGIGWuKJA5udVjfbSwxY87fk6jQvsLgWD//cx7rv/d+2bBqF0UJR1EkDCjwqoCzel+NzxrOh4aHZ///p1H+GgC4MDhDJAKyg7JAcQNqKwCPgmLFrt74iyG5/JBFnHGaaSpikiZ0x4MBownFAPXVbCcUs+gdDEUMSDSZBQfi/p2wATlxOf2x90NmYgFGGXfjWWPjD2rRwD6AI4qgLZNmaGFD3gFmRBAINuiu/s4POHiHQDAgphECjYXHQukxjAR8lVAAyBmalY70aMunhXgiAmmll7qAjNeShjAHYXGbHLhSHACBpAJzDD9oYAN504+3v/88Uf1EuDzp5Ts6yfmIcVwj1Et3YmMY66OgcRthfdDdqE2ZF8FIIGe0ACBTIKOOIfELaJbELEB9EVIWDfcFpjr1vDMJWGlekRAUBlw49xgsY3rM+JZ6tVFzFKgjALkRFIKrR5t1AE1FDbAGAEpBSzNcl8ZEBiQGZUZjnWxRAbwJlEUBwMVhw5oLjLQNQ25YjtABiUwHMivDWRMhOZEQ9RLEP1eRAOkaY4/VThQWYiwFHLUhWLcaZwiWLYC80YrOeFNdT2Lo7h+/lSDt2OAnbHorYlcIsGGGuBdkxBwO9ia8IzxvevZRAdj/kDxZ0w5zPuMsPCMfXUCSzF/xO4kkZROTMn0cWXYjBNrSAx4GsNIb6rRXfxiA2O3B5rPaVGBX8sBCG+kkdQ9NhYaRJKTa7e5qPNxGrfm2VUCzYIxBWVQik5B5yHTh203Q1uy1ThtwhAbV6qdhK9zYNN9E9VrExpzYgmHFWqyirMTW1kl8cZshBWFlFigWMYHsgSteLQr7lc7Pzi8Tk6eyM/LTs0kqt4IT5ZPLruNjt5FOKkynbcXG3xH8GxS9i7hCe7vOe9xUZ7z0955k7+Hm0Z+Sm55Oi8s/k6E2gTG/qXu9sPTU5tX7CBDxfkau0rJFP1UkkdaRYXl1KisWkmrp1NdO0RL14hFtHBlpK+eWN7lK4z1kL66aevHX8WyC5aZ2RSRYdFkqwMC61aHqqq3s0V+QVcSnpRwqFEp1mXCPRCQuPZHyO8pVyq9K0ioxyyj3UaWn1DDbK1JysLLq0r6ArK3O6YLxg+hkAArnKObDPGZsD1/76sIvv8HlOCfB5v/74VXLSwf6GWgmCPxzOnQzxxDGAAE/4n0dp4CBSjCJjAFYgNDpW70rthsUKiSaHClE24MlPzYZhv9nU6gtbWLODLS1rZ2sM0jC1FiWbBM16e8ojItEWQxufuR0IbOvTg9ZLaRitG8PNrg2jQ6dhKm2GiQyiMXoN0erTq08ekzYdRnSjDbJpM2gIk9OKp1i+YkWKtod4qwNe7YbJqqEiUnN5vdX6hdViffpNGPyi+FRfIZZ4LB7Q1s6TPYZYQR+PNm5b00IjhjfJfQarZJmOlIb1W8XVChTowGS1G+GSz61Pj4ILRi34bjQLG3CvimIg5N+FnnEGAAAA') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url('data:font/woff2;base64,d09GMgABAAAAAAKcABAAAAAABYwAAAJCAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhQbHhwoBmA/U1RBVEwAPBEIClhoCwgAATYCJAMIBCAFhCYHIAwHG4AEyD4M8GCIUf2GSCWPuDYVHS7G6yd8v6YhLB6e399/a+9z3/0DK48T3KjkyJAB1GlySlAap//bw9Wa7gVJA4BMFHKZ7vqwmftNQZhOfXWFrVHtBKAtbZ1s+8W4uM5a+lo7XwOYQsvL/8Ky4qH2+Z0Bluj1MZe8FxZ4mAVybTjUwHZQNKORboJzzXZGUa+IHj165mRmsguBfoAQRh/jRtiKVfNDcKigAxoxQ5bpaejoftLBB8h+ldvyvQZ5OrcB63Mn9miGIOkNQ2ByrFsG4KFJTkuzndKMeZOwB19FzsgxiVUIvSSGMWEa08kDnBgOHbtT2UBhGIsiZAwCCCREne/JbSD/g0TBMGaBYSxmAbVKSJOcdpCT7vzwSABCdBgICqgRGAVMBqACBKP6tsO9+dbv8BsPxm7tu227a8vtvxFX747aNM7xDw+/6Kd70ezuK/r+sM+ps8+uNBYv7rkSEMj5FZMvbJ1/aU+vUn7CR7wNH+t1Jmblt1BLEHzS57aGtge/FgYAiNzmXBgIFJf08lyNjBWJvk4rouqN974Vwjj/SL28RzHfFyoz3KJhjKGsTZNUgn5GoNbLewzUT59/NIgLGyDNHd0EuaMSHpx4IrzgyNQT0iXdEXSGBaRDFV1I9ejYE8kgIF1cU1VTQ2Po4kriFu2ubaqrfdHw+vN5D9r5JLfEuKZ69Ik7xD2JP3hnTUKvnjwgcR17hEOSviqPI2TH0FJT80Ig3N69qgdIU7OttY2hwMz1OmkCIX0dnR9X5wAAAAA=') format('woff2');}
+* { box-sizing: border-box; }
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+.bg { fill: #080D16; }
+.frame { fill: #080D16; stroke: #1B2940; stroke-width: 1.5; }
+
+.lkin { transform-box: fill-box; transform-origin: center; animation: lkin 10.5s cubic-bezier(0.22,1,0.36,1) infinite; }
+@keyframes lkin {
+  0%, 9% { opacity: 0; transform: scale(0.88); }
+  17%, 90.2% { opacity: 1; transform: scale(1); }
+  96.2%, 100% { opacity: 0; transform: scale(0.92); }
+}
+.ld0 { animation: ld0 10.5s ease-out infinite; }
+@keyframes ld0 {
+  0%, 11% { opacity: 0.2; }
+  14%, 90.2% { opacity: 1; }
+  95.2%, 100% { opacity: 0.2; }
+}
+.ld1 { animation: ld1 10.5s ease-out infinite; }
+@keyframes ld1 {
+  0%, 12.4% { opacity: 0.2; }
+  15.4%, 90.2% { opacity: 1; }
+  95.2%, 100% { opacity: 0.2; }
+}
+.ld2 { animation: ld2 10.5s ease-out infinite; }
+@keyframes ld2 {
+  0%, 13.8% { opacity: 0.2; }
+  16.8%, 90.2% { opacity: 1; }
+  95.2%, 100% { opacity: 0.2; }
+}
+.ld3 { animation: ld3 10.5s ease-out infinite; }
+@keyframes ld3 {
+  0%, 15.2% { opacity: 0.2; }
+  18.2%, 90.2% { opacity: 1; }
+  95.2%, 100% { opacity: 0.2; }
+}
+.ld4 { animation: ld4 10.5s ease-out infinite; }
+@keyframes ld4 {
+  0%, 16.6% { opacity: 0.2; }
+  19.6%, 90.2% { opacity: 1; }
+  95.2%, 100% { opacity: 0.2; }
+}
+.ld5 { animation: ld5 10.5s ease-out infinite; }
+@keyframes ld5 {
+  0%, 18% { opacity: 0.2; }
+  21%, 90.2% { opacity: 1; }
+  95.2%, 100% { opacity: 0.2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+  ]]></style>
+  <rect class="frame" x="0.75" y="0.75" width="300.5" height="90.5" rx="16" />
+
+  <g class="lkin">
+    <rect x="18" y="21" width="50" height="50" rx="12" fill="#123063" stroke="#1B2940" stroke-width="1" />
+    <g transform="translate(30, 33) scale(1.08)"><path fill="#66B2FF" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></g>
+    <text x="82" y="42" font-size="16" font-weight="700" fill="#F2F6FB">X</text>
+    <text x="82" y="61" font-size="12" fill="#8AA0BC">@mbgx1337</text>
+    <rect class="ld0" x="235" y="77" width="6" height="4" rx="1.2" fill="#123063" /><rect class="ld1" x="244" y="77" width="6" height="4" rx="1.2" fill="#123063" /><rect class="ld2" x="253" y="77" width="6" height="4" rx="1.2" fill="#1A52B0" /><rect class="ld3" x="262" y="77" width="6" height="4" rx="1.2" fill="#2A7AE8" /><rect class="ld4" x="271" y="77" width="6" height="4" rx="1.2" fill="#2A7AE8" /><rect class="ld5" x="280" y="77" width="6" height="4" rx="1.2" fill="#66B2FF" />
+  </g>
+</svg>

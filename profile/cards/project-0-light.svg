@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="198" viewBox="0 0 630 198" role="img" aria-label="MCode — Fast, lightweight Windows code editor built with Rust, Tauri 2, and CodeMirror 6.">
+  <title>MCode — Fast, lightweight Windows code editor built with Rust, Tauri 2, and CodeMirror 6.</title>
+  <style><![CDATA[
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:block;src:url('data:font/woff2;base64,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') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:block;src:url('data:font/woff2;base64,d09GMgABAAAAAAPIABAAAAAAB1QAAANsAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAVBEICoNwgz4LEAABNgIkAxAEIAWEJgcgDAcb/gVRlDDKLLIvE2wow6/QV4ilRUfZzK2eTPM2K8OeKn7lyu+D+op4CA5/7+6P1RgbMBqTyqJPeUCBZwEVBTQmURvblq2/16nv2ywFGCWZIKQAoGKLQjJIYdyKvIy5Tt2QxmaZCkS4u19sGYchZ9zCJPDm1f9l/o37H8Acdlp+1jbOufbYn7+mXqRgPTzxMz6NWuLd140iQappOPJosLVo4+lEJzjn7c405l25hBRmFnK5QqAFEEJJCAQK1I3sgzbojgEwKMK/gI40p4gqbFxj5CWIAs6iYjZVN0rkfkwD2MLdsQNEvABJDanDH9ysAI5MkMrP+0LhJxUT0OH5Ts7lL0zQCqEq0UOFGao9XpARdjuzgNqFHhoFIaMDIJAQ5bwhmwD5BRIF9FAL9NBYAVpUpaIJDTqxpC8oCH8499KiYIIQvDeKBhXQhiqOcQsoAkJIKZkozUyOSsPiopjzb9+Qeu/7d/zi61fA9j5h5x9AtfsRv/iM8N0vX3AtPvjwaeLt59nDuAZDQ6Xfs0ewsYdfyQcYnEQI7WEGyvAh1Exi5RPukCyKVDDQ1RmEIAIW+6/TcRsfHxg0bMftfpG/VrWRFijrTL27wTotUHQzR9mmG7YpliQV0kMukyRHbtfZGI4Cv27QPfuZkfHzWkM3filXhFbRK5hoYUZC/pEmI2eQtSvmK/hv7PMHZ24yC/Y3dnc0XGaq9+9tfV3MuGzIL0+er2khz8mWmpph6pwahgojzZusM3XndWZ4E93E4aW+/mL7uqXMOb8RSa8PxDdm2SbM5i1b4m8E5QaaO1U4rTfDuazh684wNrlAVLdzamKJWsV0Si0bAQCBnC9OHbwITkcvfBvUhRe4W+Me4G7P+8cpWzWufhNlCYK/TWazwz12AiC0LrIJY1pY0e5TIFBxoOpEmbtfQaJhX0EUa7jxnCCMeAWp6gYK5h1D0ZwZKBlCy2Uz8hRBiz4oq7qBdi3qv1EHDNskixhLWskYC0Q+w1ginkDWhiWrF8IQLQnrJFkiqVRPssBvCCskTCRZkoNQhVCrVpjI8WyODVPn0KaeY6MJretXN5AErAm9ks1BqAlBjoEKY9u58JIeIZI5LB9ZjjoKmUASAqSE5heQBYTZVavGE8kEillVfCSLqm0YtfrFVCk10vYfAgiVF3E0zQAAAAA=') format('woff2');}
+* { box-sizing: border-box; }
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+.bg { fill: #F2F6FB; }
+.frame { fill: #F2F6FB; stroke: #D0DDEC; stroke-width: 1.5; }
+
+.pjbody { animation: pjbody 11.5s cubic-bezier(0.22,1,0.36,1) infinite; }
+@keyframes pjbody {
+  0%, 2% { opacity: 0; transform: translateY(8px); }
+  10%, 89% { opacity: 1; transform: translateY(0); }
+  94%, 100% { opacity: 0; transform: translateY(4px); }
+}
+.pjb0 { animation: pjb0 11.5s ease-out infinite; }
+@keyframes pjb0 {
+  0%, 1% { opacity: 0.16; }
+  4%, 88% { opacity: 1; }
+  91%, 100% { opacity: 0.16; }
+}
+.pjb1 { animation: pjb1 11.5s ease-out infinite; }
+@keyframes pjb1 {
+  0%, 1.9% { opacity: 0.16; }
+  4.9%, 88.33% { opacity: 1; }
+  91.33%, 100% { opacity: 0.16; }
+}
+.pjb2 { animation: pjb2 11.5s ease-out infinite; }
+@keyframes pjb2 {
+  0%, 2.8% { opacity: 0.16; }
+  5.8%, 88.67% { opacity: 1; }
+  91.67%, 100% { opacity: 0.16; }
+}
+.pjb3 { animation: pjb3 11.5s ease-out infinite; }
+@keyframes pjb3 {
+  0%, 3.7% { opacity: 0.16; }
+  6.7%, 89% { opacity: 1; }
+  92%, 100% { opacity: 0.16; }
+}
+.pjb4 { animation: pjb4 11.5s ease-out infinite; }
+@keyframes pjb4 {
+  0%, 4.6% { opacity: 0.16; }
+  7.6%, 89.33% { opacity: 1; }
+  92.33%, 100% { opacity: 0.16; }
+}
+.pjb5 { animation: pjb5 11.5s ease-out infinite; }
+@keyframes pjb5 {
+  0%, 5.5% { opacity: 0.16; }
+  8.5%, 89.67% { opacity: 1; }
+  92.67%, 100% { opacity: 0.16; }
+}
+.pjb6 { animation: pjb6 11.5s ease-out infinite; }
+@keyframes pjb6 {
+  0%, 6.4% { opacity: 0.16; }
+  9.4%, 90% { opacity: 1; }
+  93%, 100% { opacity: 0.16; }
+}
+.pjb7 { animation: pjb7 11.5s ease-out infinite; }
+@keyframes pjb7 {
+  0%, 7.3% { opacity: 0.16; }
+  10.3%, 90.33% { opacity: 1; }
+  93.33%, 100% { opacity: 0.16; }
+}
+.pjb8 { animation: pjb8 11.5s ease-out infinite; }
+@keyframes pjb8 {
+  0%, 8.2% { opacity: 0.16; }
+  11.2%, 90.67% { opacity: 1; }
+  93.67%, 100% { opacity: 0.16; }
+}
+.pjb9 { animation: pjb9 11.5s ease-out infinite; }
+@keyframes pjb9 {
+  0%, 9.1% { opacity: 0.16; }
+  12.1%, 91% { opacity: 1; }
+  94%, 100% { opacity: 0.16; }
+}
+.pjb10 { animation: pjb10 11.5s ease-out infinite; }
+@keyframes pjb10 {
+  0%, 10% { opacity: 0.16; }
+  13%, 91.33% { opacity: 1; }
+  94.33%, 100% { opacity: 0.16; }
+}
+.pjb11 { animation: pjb11 11.5s ease-out infinite; }
+@keyframes pjb11 {
+  0%, 10.9% { opacity: 0.16; }
+  13.9%, 91.67% { opacity: 1; }
+  94.67%, 100% { opacity: 0.16; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+  ]]></style>
+  <rect class="frame" x="0.75" y="0.75" width="628.5" height="196.5" rx="16" />
+
+  <rect class="pjb0" x="28" y="18" width="9" height="4" rx="1.5" fill="#B8D3F8" /><rect class="pjb1" x="41" y="18" width="9" height="4" rx="1.5" fill="#B8D3F8" /><rect class="pjb2" x="54" y="18" width="9" height="4" rx="1.5" fill="#B8D3F8" /><rect class="pjb3" x="67" y="18" width="9" height="4" rx="1.5" fill="#6EA8F0" /><rect class="pjb4" x="80" y="18" width="9" height="4" rx="1.5" fill="#6EA8F0" /><rect class="pjb5" x="93" y="18" width="9" height="4" rx="1.5" fill="#6EA8F0" /><rect class="pjb6" x="106" y="18" width="9" height="4" rx="1.5" fill="#1E6FE0" /><rect class="pjb7" x="119" y="18" width="9" height="4" rx="1.5" fill="#1E6FE0" /><rect class="pjb8" x="132" y="18" width="9" height="4" rx="1.5" fill="#1E6FE0" /><rect class="pjb9" x="145" y="18" width="9" height="4" rx="1.5" fill="#0C3D99" /><rect class="pjb10" x="158" y="18" width="9" height="4" rx="1.5" fill="#0C3D99" /><rect class="pjb11" x="171" y="18" width="9" height="4" rx="1.5" fill="#0C3D99" />
+  <g class="pjbody">
+    <rect x="28" y="38" width="14" height="14" rx="3.5" fill="#1E6FE0" />
+    <rect x="32" y="42" width="6" height="6" rx="1.5" fill="#F2F6FB" />
+    <text x="52" y="51" font-size="20" font-weight="700" fill="#0B1526">MCode</text>
+    <g transform="translate(574, 32)" fill="none" stroke="#546880" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="0" y="0" width="28" height="28" rx="7" fill="#E0E9F5" stroke="#D0DDEC" stroke-width="1" />
+    <path d="M10 18L18 10M11.5 10H18V16.5" />
+  </g>
+    <text x="28" y="96" font-size="14.5" fill="#546880">Fast, lightweight Windows code editor built with</text>
+    <text x="28" y="120" font-size="14.5" fill="#546880">Rust, Tauri 2, and CodeMirror 6.</text>
+    <line x1="28" y1="136" x2="602" y2="136" stroke="#D0DDEC" stroke-width="1" opacity="0.7" />
+    <rect x="28" y="154" width="11" height="11" rx="3" fill="#1E6FE0" />
+    <text x="47" y="164" font-size="13" fill="#0B1526">TypeScript</text>
+    <rect x="536.4" y="148" width="65.6" height="24" rx="6" fill="#E0E9F5" stroke="#D0DDEC" stroke-width="1" />
+       <text x="569.2" y="164" text-anchor="middle" font-size="11.5" fill="#0B1526">Editor</text>
+    <rect x="455.2" y="148" width="73.2" height="24" rx="6" fill="#E0E9F5" stroke="#D0DDEC" stroke-width="1" />
+       <text x="491.8" y="164" text-anchor="middle" font-size="11.5" fill="#0B1526">Tauri 2</text>
+    <rect x="395.2" y="148" width="52" height="24" rx="6" fill="#E0E9F5" stroke="#D0DDEC" stroke-width="1" />
+       <text x="421.2" y="164" text-anchor="middle" font-size="11.5" fill="#0B1526">Rust</text>
+  </g>
+</svg>
